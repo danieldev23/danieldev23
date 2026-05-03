@@ -115,7 +115,7 @@ I automate everything that takes more than 5 minutes 🤖
 
 ---
 
-## 🎯 2025 Goals
+## 🎯 2026 Goals
 
 - ☁️ AWS Solutions Architect & CKA certifications
 - 🔧 Master Kubernetes & service mesh patterns
@@ -130,7 +130,7 @@ I automate everything that takes more than 5 minutes 🤖
 Open to **DevOps/Fullstack opportunities**, **technical collaborations**, and **knowledge sharing**.
 
 📫 **dangquochuy.connect@gmail.com**  
-🌐 **[dangquochuy.id.vn](https://www.dangquochuy.id.vn/)**
+🌐 **[dangquochuy.xyz](https://www.dangquochuy.xyz/)**
 
 ---
 
