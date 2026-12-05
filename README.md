@@ -47,6 +47,14 @@ I automate everything that takes more than 5 minutes 🤖
 
 ---
 
+## 🔥 Featured Products & Open Source
+
+- **[ChoCode API Hub](https://chocode.com.vn/apis)** ([API Playground](https://chocode.com.vn/api-docs) · [Python/JS SDK & MCP](https://github.com/danieldev23/chocode-api-sdk)) — 1,268 RESTful endpoints for **Shopee, Shopee Affiliate, Lazada, Taobao, TikTok Mobile & Muse** with monthly free tier and automated USDT (BEP-20) billing.
+- **[fluent-blue](https://github.com/danieldev23/fluent-blue)** — Modern token-driven UI design system (109 components) for PyQt6 & PySide6.
+- **[frida-ssl-bypass](https://github.com/danieldev23/frida-ssl-bypass)** — Dynamic instrumentation utilities for mobile SSL pinning research.
+
+---
+
 ## 💻 Tech Stack
 
 **Languages**  
